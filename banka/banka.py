@@ -53,9 +53,10 @@ class Banka:
         for ucet in self.ucty:
             print(ucet)
 
-    def __str__(self):
+    def __str__ (self):
         return  f"Banka {self.nazov} s poctom uctov {len(self.ucty)}"
-     def mesacna_uzavierka(self):
+
+    def mesacna_uzavierka(self):
         for ucet in self.ucty:
             ucet.pripocitaj_urok()
             ucet.odpocitaj_poplatok()
